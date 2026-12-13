@@ -398,6 +398,7 @@ Community-maintained plugin marketplaces you can add to access additional plugin
 
 ### Skills & Frameworks
 - [aurakit](https://github.com/smorky850612/Aurakit) — All-in-one Claude Code skill: 46 modes, 23 sub-agents, 6-layer OWASP security, 10 lifecycle hooks, ~55% token savings. Cross-platform (Codex, Cursor, Manus, Windsurf). Install: `npx @smorky85/aurakit`
+| [meestierolff/rankbyai-skills](https://github.com/meestierolff/rankbyai-skills) | 2 plugins: `rankbyai-skills` (4 free local AI visibility skills, no account, no key) and `rankbyai` (the Rank By AI MCP connector with 5 skills, account needed) | `claude plugin marketplace add meestierolff/rankbyai-skills` then `claude plugin install rankbyai-skills@rankbyai` |
 
 ## Resources
 - [Claudebin](https://claudebin.com) ([GitHub](https://github.com/wunderlabs-dev/claudebin.com/)) - A minimalistic tool for publishing and sharing Claude coding sessions.
